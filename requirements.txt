@@ -1,0 +1,8 @@
+Flask
+tensorflow
+scikit-learn
+numpy
+opencv-python
+h5py
+Pillow
+fpdf
